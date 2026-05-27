@@ -1,0 +1,11 @@
+name: CompareClusteringAlgos
+title: CompareClusteringAlgos
+username:
+account: andybunn
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 4096755
+bundleId: 12032113
+url: https://andybunn.shinyapps.io/CompareClusteringAlgos/
+asMultiple: FALSE
+asStatic: FALSE
